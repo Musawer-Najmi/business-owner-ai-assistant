@@ -2,6 +2,8 @@
 
 General overview of an n8n automation built for a made-to-order fashion retailer. Workflow files and business details are private.
 
+**[High-level design and flow diagrams](HLD.md)**
+
 ## The commercial task
 
 The owner needs answers and small actions from the shop and factory systems without opening each one.
